@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-primary:"Nunito", "sans-serif";--font-secondary:"Caveat", "cursive";
+  --font-third: "Manrope","sans-serif";
+  --color-primary: #fbd45a;
+  --color-secondary: #00715d;
+  --color-third: #283734;
+  --color-fourth: #f9f4e8;
+}
+
+.span{
+    @apply font-secondary text-white;
+}
+
+.p{
+    @apply font-third;
+}
+
+.h{
+    @apply font-primary text-black text-xl m-0;
+}
+
+.strong{
+    @apply text-primary;
+}
+
+.a{
+    @apply text-white no-underline list-none
+}
+
+.button{
+    @apply border-none rounded-[25px] outline-none font-third flex justify-center items-center gap-[5px] cursor-pointer
+}
+
+.footer_box{
+    @apply relative w-[400px] h-[241px] box-border px-[25px] py-[10px] flex flex-col gap-[12px]
+}
+
+.footer_box_middle{
+    @apply relative w-[170px] h-[241px] flex flex-col justify-start items-start
+}
+
+.footer_title{
+    @apply text-[20px] text-black font-[800] leading-[20px]  tracking-[0.02em] mb-[30px]
+}
+
+.links{
+    @apply mb-[5px] flex justify-start items-center gap-[10px]
+}
